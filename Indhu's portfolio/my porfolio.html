@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indhumani's Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    nav a button:hover {
+      background-color: #388e3c;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    #about {
+      background-color: #f0f0f0;
+    }
+
+    #skills {
+      background-color: #e1f5fe;
+    }
+
+    #project {
+      background-color: #e8f5e9;
+    }
+
+    #education {
+      background-color: #fff3e0;
+    }
+
+    #contact {
+      background-color: #fce4ec;
+    }
+
+    img {
+      width: 200px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table, th, td {
+      border: 1px solid #bbb;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #c8e6c9;
+    }
+
+    td {
+      background-color: #fff;
+    }
+
+    input, textarea {
+      padding: 10px;
+      margin: 8px 0;
+      width: 100%;
+      max-width: 400px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button[type="submit"] {
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #c2185b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #333;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <nav>
+      <a href="#about"><button>About</button></a>
+      <a href="#skills"><button>Skills</button></a>
+      <a href="#education"><button>Education</button></a>
+      <a href="#project"><button>Projects</button></a>
+      <a href="#contact"><button>Contact</button></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <img src="IM's pic.jpeg" alt="My Photo" />
+      <h1>Indhumani Jajula</h1>
+      <p>Motivated Information Technology undergraduate with a strong foundation in Python programming, web development.</p>
+      <p>I am currently pursuing my B.Tech at <em>Vijaya Institute of Technology for Women</em>.</p>
+    </section>
+
+    <section id="skills">
+      <h1>My Skills</h1>
+      <ol>
+        <li>Communication - 4/5</li>
+        <li>Python Programming Basics</li>
+        <li>HTML & CSS Basics – static web pages, portfolio sites</li>
+        <li>Excel (Basic)</li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h1>Education</h1>
+      <ul>
+        <li><strong>BTECH (IT)</strong>, VITW, 2022–2026 (<strong>CGPA: 6.9</strong>)</li>
+        <li><strong>Intermediate (MPC)</strong>, Sri Chaitanya College, 2020–2022 (<strong>percent: 71.3%</strong>)</li>
+        <li><strong>SSC</strong>, Sri Chaitanya School, 2020 (<strong>CGPA: 9.7</strong>)</li>
+      </ul>
+    </section>
+
+    <section id="project">
+      <h1>My Projects</h1>
+      <table>
+        <tr>
+          <th>Project</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td>Portfolio Website</td>
+          <td>I built this personal portfolio using HTML, CSS, and JavaScript.</td>
+        </tr>
+        <tr>
+          <td>Student Profile Generator</td>
+          <td>Developed a Python mini-project that collects, processes, and displays student profile information, applying core programming concepts including data handling and structured output..</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h1>Contact Me</h1>
+      <form action="mailto:Indhumani.jajula@example.com" method="post" enctype="text/plain">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br />
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br />
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea><br />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+ <footer>
+  © 2026 Indhumani Jajula | All Rights Reserved
+</footer>
+
+</body>
+</html>
